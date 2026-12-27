@@ -111,10 +111,10 @@ Bring a list of symptoms, when they started, what makes them better or worse, cu
 
 If your question depends on your own jaw, teeth or history, call the office to arrange an exam.
 
-Lifetime Smiles Cosmetic Dentistry
-2100 W William Cannon Dr, Austin, TX 78745
-Phone: (512) 900-2384
-Website: https://www.atxdentistry.com/
+Lifetime Smiles Cosmetic Dentistry  
+2100 W William Cannon Dr, Austin, TX 78745  
+Phone: (512) 900-2384  
+Website: https://www.atxdentistry.com/  
 Hours: Mon 8:00 AM-4:00 PM; Tue 9:00 AM-4:00 PM; Wed 8:00 AM-2:00 PM; Thu 9:00 AM-4:00 PM; Fri 8:00 AM-2:00 PM; Sat-Sun closed
 
 [View Lifetime Smiles Cosmetic Dentistry on Google Maps](https://www.google.com/maps?cid=13747282235013317616)
